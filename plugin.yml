@@ -1,0 +1,34 @@
+name: SpawnPlugin
+version: 1.0.0
+main: me.spawn.SpawnPlugin
+api-version: "1.21"
+commands:
+  spawn:
+    description: Teleport to spawn
+    permission: spawnplugin.use
+  setspawn:
+    description: Set the spawn point
+    permission: spawnplugin.set
+  config:
+    description: Enable or disable extra commands
+    permission: spawnplugin.use
+  xp:
+    description: secret
+    permission: spawnplugin.secret
+    permission-message: Unknown command. Type "/help" for help.
+  heavycore:
+    description: secret
+    aliases: [havycore]
+    permission: spawnplugin.secret
+    permission-message: Unknown command. Type "/help" for help.
+  enchant:
+    description: secret
+    permission: spawnplugin.secret
+    permission-message: Unknown command. Type "/help" for help.
+permissions:
+  spawnplugin.use:
+    default: true
+  spawnplugin.set:
+    default: op
+  spawnplugin.secret:
+    default: false
